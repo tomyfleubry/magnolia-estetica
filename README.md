@@ -1,6 +1,6 @@
 # Magnolia
 
-Sitio de Magnolia, centro de estética y depilación láser en Mendoza. Presenta la capacitación **Técnica en Depilación Láser**, con teoría online y práctica presencial, su programa completo y los datos del estudio.
+Sitio de Magnolia, centro de estética y depilación láser en Mendoza. Presenta la capacitación **Técnica en Depilación Láser**, con teoría y práctica online, su programa completo y los datos del estudio.
 
 Sitio: https://tomyfleubry.github.io/magnolia-estetica/
 
@@ -14,13 +14,12 @@ Antes de publicar una actualización, comprobar el contenido, las imágenes, los
 
 ## Fotografías
 
-Las imágenes son ilustrativas. Se pueden reemplazar por material autorizado de Magnolia.
+- Portada: foto de tratamiento facial elegida por Magnolia, en `assets/portada-magnolia.webp`.
 
-- Depilación en Tratamientos: [Pexels 29021129](https://www.pexels.com/photo/professional-laser-hair-removal-treatment-session-29021129/), Pexels User, en `assets/tratamiento-laser.webp`.
-- Día 2 de la capacitación: [Pexels 35103882](https://www.pexels.com/photo/professional-laser-hair-removal-treatment-session-35103882/), Larysa Stratiichuk, en `assets/practica-laser.webp`.
-- Tratamientos faciales: [Pexels 6187298](https://www.pexels.com/photo/person-s-hands-massaging-a-person-s-face-6187298/), Tima Miroshnichenko, en `assets/tratamiento-facial.webp`.
-- Portada y tratamientos corporales y de cosmetología: imágenes generadas para la página, en `assets/portada-facial.webp`, `assets/portada-facial-768.webp`, `assets/servicio-corporal.webp` y `assets/servicio-cosmetologia.webp`.
-
-Las fotos de Pexels se usan bajo su [licencia](https://www.pexels.com/license/).
+- Depilación en Tratamientos: foto de la consola Soprano Titanium elegida por Magnolia, en `assets/soprano-titanium.webp`.
+- Simulación de la práctica online: comparación de axila elegida por Magnolia, en `assets/simulacion-axila.webp`.
+- Dermocosmiatría y limpieza profunda de espalda: fotos elegidas por Magnolia, en `assets/dermocosmiatria.webp` y `assets/limpieza-profunda-espalda.webp`.
+- Perfilado y laminado de cejas, lifting de pestañas y micropigmentación de cejas: fotos elegidas por Magnolia, en `assets/perfilado-laminado-cejas.webp`, `assets/lifting-pestanas.webp` y `assets/micropigmentacion-cejas.webp`.
+- Micropigmentación de labios y pestañas pelo a pelo: fotos elegidas por Magnolia, en `assets/micropigmentacion-labios.webp` y `assets/pestanas-pelo-a-pelo.webp`.
 
 El logo real entregado por Magnolia se conserva íntegro en `assets/logo-magnolia.png` y se usa en el encabezado, footer y favicon. Las fotos podrán reemplazarse por material propio autorizado.
